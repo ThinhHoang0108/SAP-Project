@@ -1,0 +1,8 @@
+<mvc:View controllerName="myfs01app.controller.ProductDetail"
+    xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	displayBlock="true">
+	<Page id="page" title="{i18n>productdetail}">
+        <content />
+    </Page>
+</mvc:View>

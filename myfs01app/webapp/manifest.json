@@ -76,6 +76,27 @@
                     "target": [
                         "TargetMainView"
                     ]
+                },
+                {
+                    "name": "RouteProductList",
+                    "pattern": "productlist",
+                    "target": [
+                        "TargetProductList"
+                    ]
+                },
+                {
+                    "name": "RouteProductDetail",
+                    "pattern": "productdetail",
+                    "target": [
+                        "TargetProductDetail"
+                    ]
+                },
+                {
+                    "name": "RouteWelcome",
+                    "pattern": "welcome",
+                    "target": [
+                        "TargetWelcome"
+                    ]
                 }
             ],
             "targets": {
@@ -85,6 +106,27 @@
                     "clearControlAggregation": false,
                     "viewId": "MainView",
                     "viewName": "MainView"
+                },
+                "TargetProductList": {
+                    "viewType": "XML",
+                    "transition": "Slide",
+                    "clearControlAggregation": false,
+                    "viewId": "ProductList",
+                    "viewName": "ProductList"
+                },
+                "TargetProductDetail": {
+                    "viewType": "XML",
+                    "transition": "Slide",
+                    "clearControlAggregation": false,
+                    "viewId": "ProductDetail",
+                    "viewName": "ProductDetail"
+                },
+                "TargetWelcome": {
+                    "viewType": "XML",
+                    "transition": "Slide",
+                    "clearControlAggregation": false,
+                    "viewId": "Welcome",
+                    "viewName": "Welcome"
                 }
             }
         },

@@ -1,0 +1,8 @@
+<mvc:View controllerName="myfs01app.controller.Welcome"
+    xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	displayBlock="true">
+	<Page id="page" title="{i18n>welcome}">
+        <content />
+    </Page>
+</mvc:View>
