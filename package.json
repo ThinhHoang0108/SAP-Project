@@ -1,0 +1,17 @@
+{
+    "name": "com.sap.demo.hxtproject",
+    "scripts": {
+        "build": "mbt build --mtar com.sap.demo.hxtproject.mtar",
+        "build:workspaces": "npm run build --workspaces --if-present",
+        "deploy": "cf deploy mta_archives/com.sap.demo.hxtproject.mtar --retries 0",
+        "lint": "npm run lint --workspaces --if-present",
+        "ui5lint": "npm run ui5lint --workspaces --if-present",
+        "start:myfs01app": "npm start --workspace myfs01app"
+    },
+    "dependencies": {
+        "mbt": "^1"
+    },
+    "workspaces": [
+        "myfs01app"
+    ]
+}

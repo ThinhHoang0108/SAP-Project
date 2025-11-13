@@ -1,0 +1,13 @@
+{
+  "generator-ui5-project": {
+    "namespaceUI5": "com.sap.demo",
+    "projectName": "hxtproject",
+    "uimoduleName": "myfs01app",
+    "enableFPM": false,
+    "platform": "Static webserver",
+    "ui5Libs": "Content delivery network (SAPUI5)",
+    "newDir": true,
+    "initRepo": true,
+    "projectId": "com.sap.demo.hxtproject"
+  }
+}
